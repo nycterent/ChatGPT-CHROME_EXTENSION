@@ -1,0 +1,22 @@
+CHROME_EXTENSION/service-worker.js
+  s_5210e3b6500ccd::t_10a534b93399e6 265,276
+  s_5210e3b6500ccd::t_fdb2a13ed84c24 312,333,380
+CHROME_EXTENSION/popup/popup.js
+  s_5210e3b6500ccd::t_db80c25395bb4c 36,42,48,55,61,66,118,127,136,145,148,154,161,170,179,189,197,205,212,215,221,234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "5a7ba34d03858670006f65118ea4b0d9d17d49a0",
+  "prompts": {},
+  "sessions": {
+    "s_5210e3b6500ccd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "565a8d2c-2df7-4fa8-b5f9-4976bce37e92",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Marty <saint@ghost.lt>"
+    }
+  }
+}
