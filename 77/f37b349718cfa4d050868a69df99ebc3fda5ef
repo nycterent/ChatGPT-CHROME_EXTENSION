@@ -1,0 +1,34 @@
+headless-backup/.gitignore
+  s_aa3f7f036958c0::t_a4d191374b7358 1-4
+headless-backup/backup.mjs
+  s_aa3f7f036958c0::t_a4d191374b7358 1-12,14-18,23-24,26-56
+  s_aa3f7f036958c0::t_43940c8dadcac6 13,19-22,25
+headless-backup/com.user.chatgpt-backup.plist
+  s_aa3f7f036958c0::t_a4d191374b7358 1-29
+headless-backup/package.json
+  s_aa3f7f036958c0::t_a4d191374b7358 1-13
+headless-backup/README.md
+  s_aa3f7f036958c0::t_a4d191374b7358 1-60
+headless-backup/login.mjs
+  s_aa3f7f036958c0::t_43940c8dadcac6 8,14-17,20
+  s_aa3f7f036958c0::t_a4d191374b7358 1-7,9-13,18-19,21-58
+headless-backup/lib/fetch-logic.mjs
+  s_aa3f7f036958c0::t_a4d191374b7358 1-19,49-54,58-96,98-106,114-119,121-136,141-142,150-151,153
+  s_aa3f7f036958c0::t_38a435a0e13c1d 20-48,55-57,97,107-113,120,137-140,143-149,152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "77f37b349718cfa4d050868a69df99ebc3fda5ef",
+  "prompts": {},
+  "sessions": {
+    "s_aa3f7f036958c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e7310-a1ab-7b60-bdb5-08b9cadd4370",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Marty <saint@ghost.lt>"
+    }
+  }
+}
