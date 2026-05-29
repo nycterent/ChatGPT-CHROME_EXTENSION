@@ -1,0 +1,19 @@
+headless-backup/lib/fetch-logic.mjs
+  s_aa3f7f036958c0::t_85b94b12327b65 9-11,14-15,131-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "9536951fff42c6b5d5f55809cf954eac369dc184",
+  "prompts": {},
+  "sessions": {
+    "s_aa3f7f036958c0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e7310-a1ab-7b60-bdb5-08b9cadd4370",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Marty <saint@ghost.lt>"
+    }
+  }
+}
