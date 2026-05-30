@@ -1,0 +1,21 @@
+CHANGELOG.md
+  s_5210e3b6500ccd::t_b10af1d8e79159 35
+CHROME_EXTENSION/service-worker.js
+  s_5210e3b6500ccd::t_912f2e5b4cca2e 607-621
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "62afe2d41b7ccac287b59f15881eb30e262717eb",
+  "prompts": {},
+  "sessions": {
+    "s_5210e3b6500ccd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "565a8d2c-2df7-4fa8-b5f9-4976bce37e92",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Marty <saint@ghost.lt>"
+    }
+  }
+}
