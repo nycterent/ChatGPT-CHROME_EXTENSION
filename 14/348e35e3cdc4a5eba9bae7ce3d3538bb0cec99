@@ -1,0 +1,22 @@
+CHROME_EXTENSION/service-worker.js
+  s_5210e3b6500ccd::t_04781db0ddb45d 187,221,267,348,360,407,420,445-447,453,459,508,560,671,696,721,746,773,794,803,813,904,927,996,1009,1082,1089,1179,1190
+  s_5210e3b6500ccd::t_de67e4ad0da408 1-7
+CHROME_EXTENSION/manifest.json
+  s_5210e3b6500ccd::t_a764e4a0d4454d 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "14348e35e3cdc4a5eba9bae7ce3d3538bb0cec99",
+  "prompts": {},
+  "sessions": {
+    "s_5210e3b6500ccd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "565a8d2c-2df7-4fa8-b5f9-4976bce37e92",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Marty <saint@ghost.lt>"
+    }
+  }
+}
